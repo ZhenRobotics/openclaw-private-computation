@@ -1,0 +1,62 @@
+{
+  "name": "openclaw-private-computation",
+  "version": "0.1.0",
+  "description": "Zero-Knowledge Execution for Sensitive Agent Tasks - Privacy computing framework for AI Agents",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "openclaw": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "start": "tsx src/sdk/index.ts",
+    "dev": "tsx watch src/sdk/index.ts",
+    "build": "tsc",
+    "test": "node --test tests/**/*.test.ts",
+    "test:unit": "node --test tests/unit/**/*.test.ts",
+    "test:integration": "node --test tests/integration/**/*.test.ts",
+    "cli": "tsx src/cli/index.ts"
+  },
+  "keywords": [
+    "privacy",
+    "private-computation",
+    "zero-knowledge",
+    "zk-snarks",
+    "homomorphic-encryption",
+    "ai-agent",
+    "secure-execution",
+    "tee",
+    "encryption",
+    "openclaw"
+  ],
+  "author": "justin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZhenRobotics/openclaw-private-computation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZhenRobotics/openclaw-private-computation/issues"
+  },
+  "homepage": "https://github.com/ZhenRobotics/openclaw-private-computation#readme",
+  "dependencies": {
+    "snarkjs": "^0.7.5",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ]
+}
